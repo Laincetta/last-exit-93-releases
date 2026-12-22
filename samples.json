@@ -1,0 +1,269 @@
+{
+  "final": [
+    {
+      "seed": 231197,
+      "edition": "Lite",
+      "chunks": 751,
+      "villages": 2,
+      "metrostations": 0,
+      "issues": 0,
+      "markets": 0,
+      "roads": 11,
+      "longest": 101,
+      "tapes": 6,
+      "samples": {
+        "formerly_crashing_chunk": [
+          "another_furniture:yellow_sofa",
+          "another_furniture:yellow_sofa",
+          "another_furniture:yellow_sofa"
+        ],
+        "-8,3 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "-7,3 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "seed": 16577,
+      "edition": "Lite",
+      "chunks": 883,
+      "villages": 0,
+      "metrostations": 3,
+      "issues": 0,
+      "markets": 1,
+      "roads": 15,
+      "longest": 114,
+      "tapes": 1,
+      "samples": {
+        "-15,-4 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "-13,-4 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "-5,5 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "powder_snow": 0,
+        "lava": 0,
+        "drives": [
+          "1 37/37 turns=1 y=71 path=-126,-166/-126,-171/-158,-171 sweep=2.4x2.2",
+          "1 45/45 turns=1 y=71 path=-118,-166/-118,-171/-158,-171 sweep=2.4x2.2"
+        ]
+      }
+    },
+    {
+      "seed": 19930709,
+      "edition": "Lite",
+      "chunks": 992,
+      "villages": 1,
+      "metrostations": 3,
+      "issues": 0,
+      "markets": 0,
+      "roads": 14,
+      "longest": 174,
+      "tapes": 6,
+      "samples": {
+        "9,9 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "temple": [
+          "grass_block",
+          "oak_door",
+          "oak_door"
+        ],
+        "corner": [
+          "air",
+          "stone",
+          "knoxdecals:dry_grass_block",
+          "air",
+          "air"
+        ],
+        "east_edge": [
+          78,
+          78,
+          78,
+          77,
+          78,
+          77,
+          78,
+          77,
+          78,
+          77,
+          78,
+          78,
+          78,
+          77,
+          78,
+          77,
+          78,
+          77,
+          78,
+          77,
+          78,
+          78,
+          78,
+          77,
+          78,
+          77,
+          78,
+          77,
+          78,
+          77,
+          78,
+          77
+        ]
+      }
+    },
+    {
+      "seed": -31957731,
+      "edition": "Full",
+      "chunks": 1236,
+      "villages": 3,
+      "metrostations": 3,
+      "issues": 0,
+      "markets": 0,
+      "roads": 17,
+      "longest": 318,
+      "tapes": 1,
+      "samples": {
+        "-11,-1 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "bank": [
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block",
+          "grass_block"
+        ]
+      }
+    },
+    {
+      "seed": 58738,
+      "edition": "Full",
+      "chunks": 878,
+      "villages": 0,
+      "metrostations": 3,
+      "issues": 0,
+      "markets": 1,
+      "roads": 16,
+      "longest": 194,
+      "tapes": 3,
+      "samples": {
+        "-13,-10 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "-13,-9 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "-14,-8 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "-13,-6 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ],
+        "tunnel": 12,
+        "ladder": 23
+      }
+    },
+    {
+      "seed": -501,
+      "edition": "Full",
+      "chunks": 745,
+      "villages": 0,
+      "metrostations": 2,
+      "issues": 0,
+      "markets": 1,
+      "roads": 2,
+      "longest": 256,
+      "tapes": 16,
+      "samples": {
+        "ladder": 23
+      }
+    },
+    {
+      "seed": -11237,
+      "edition": "Full",
+      "chunks": 721,
+      "villages": 0,
+      "metrostations": 1,
+      "issues": 0,
+      "markets": 0,
+      "roads": 9,
+      "longest": 85,
+      "tapes": 1,
+      "samples": {
+        "18,13 asphalt/paint/oriented": [
+          112,
+          16,
+          16
+        ]
+      }
+    }
+  ],
+  "problems": {},
+  "failed_moves": [],
+  "all_test_seeds": [
+    -31957731,
+    -19870105,
+    -157517,
+    -11237,
+    -501,
+    1910,
+    7581,
+    7812,
+    16577,
+    58738,
+    88319,
+    94820,
+    99432,
+    165715,
+    191337,
+    231197,
+    381991,
+    3398851,
+    4788115,
+    5891173,
+    19860921,
+    19930506,
+    19930709,
+    19941116,
+    4294967305
+  ]
+}
