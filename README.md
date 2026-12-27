@@ -2,13 +2,23 @@
 
 **Кооперативное выживание в округе Нокс** · Minecraft Java 1.20.1 · Forge 47.4.10
 
-[Скачать лаунчер для Windows x64](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Last_Exit_93_0.9.5.8-rc7_Launcher.zip) · [Все файлы RC7](https://github.com/Laincetta/last-exit-93-releases/releases/tag/v0.9.5.8-rc7) · [Контрольные суммы](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/SHA256SUMS.txt)
+[Скачать лаунчер для Windows x64](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Last_Exit_93_Launcher_1.zip) · [Все файлы RC7](https://github.com/Laincetta/last-exit-93-releases/releases/tag/v0.9.5.8-rc7) · [Контрольные суммы игры](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/SHA256SUMS.txt)
 
 ![Городской перекрёсток и вход в метро](screens/crossing.png)
 
-## Как начать играть
+## Если RC6 или RC7 уже установлена
 
-1. Скачай [лаунчер RC7 для Windows x64](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Last_Exit_93_0.9.5.8-rc7_Launcher.zip). Распакуй **весь ZIP** в новую папку. Старую сборку и сохранения оставь на месте.
+1. Закрой Minecraft и все окна Last Exit.
+2. Один раз скачай и запусти [обновление старого лаунчера для Windows, 301 КБ](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Last_Exit_93_Enable_Fast_Update.exe). Выбери **Last Exit 93.exe** в своей папке игры. Установщик сохранит копию заменяемых файлов в `.launcher-backups`.
+3. В открывшемся лаунчере выбери **Full** или **Lite** и нажми **Fast Update** (`Ctrl+U`). После обновления нажми **Играть**.
+
+В дальнейшем **Fast Update** сам проверяет лаунчер и выбранную сборку. При обновлении лаунчер перезапустится и продолжит проверку игры. Если используешь обе редакции, повтори проверку для второй. Технический ZIP с именем `FastUpdate` вручную распаковывать не нужно.
+
+[Контрольные суммы файлов лаунчера](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Launcher_1_SHA256.txt)
+
+## Первая установка
+
+1. Скачай [лаунчер RC7 для Windows x64](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Last_Exit_93_Launcher_1.zip). Распакуй **весь ZIP** в новую папку. Старую сборку и сохранения оставь на месте.
 2. Запусти **Last Exit 93.exe**. Выбери **Full** с шейдерами или **Lite** без них и нажми **Установить**. Для первого запуска нужен интернет. Java 17 и моды скачиваются автоматически.
 3. Нажми **Играть**. Войди через Prism Launcher в учётную запись Microsoft с Minecraft Java Edition.
 4. Передай владельцу сервера свой ник Java для белого списка. В игре открой **Сетевая игра → Добавить сервер** и введи полученный у него адрес. Обе редакции рассчитаны на один сервер RC7.
