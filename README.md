@@ -1,24 +1,24 @@
-# Last Exit ’93 · RC7
+# Last Exit ’93 · RC7 Hotfix · 0.9.5.9-rc7
 
 **Кооперативное выживание в округе Нокс** · Minecraft Java 1.20.1 · Forge 47.4.10
 
-[Скачать лаунчер для Windows x64](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Last_Exit_93_Launcher_1.zip) · [Все файлы RC7](https://github.com/Laincetta/last-exit-93-releases/releases/tag/v0.9.5.8-rc7) · [Контрольные суммы игры](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/SHA256SUMS.txt)
+[Скачать лаунчер для Windows x64](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.9-rc7/Last_Exit_93_Launcher_2.zip) · [Все файлы RC7](https://github.com/Laincetta/last-exit-93-releases/releases/tag/v0.9.5.9-rc7) · [Контрольные суммы игры](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.9-rc7/SHA256SUMS.txt)
 
 ![Городской перекрёсток и вход в метро](screens/crossing.png)
 
 ## Если RC6 или RC7 уже установлена
 
-1. Закрой Minecraft и все окна Last Exit.
-2. Один раз скачай и запусти [обновление старого лаунчера для Windows, 301 КБ](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Last_Exit_93_Enable_Fast_Update.exe). Выбери **Last Exit 93.exe** в своей папке игры. Установщик сохранит копию заменяемых файлов в `.launcher-backups`.
-3. В открывшемся лаунчере выбери **Full** или **Lite** и нажми **Fast Update** (`Ctrl+U`). После обновления нажми **Играть**.
+1. Закрой Minecraft. Если у тебя уже установлен лаунчер с самообновлением, переходи к шагу 3.
+2. Если у тебя старая версия без самообновления, закрой все окна Last Exit. Один раз скачай и запусти [обновление старого лаунчера для Windows, 301 КБ](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Last_Exit_93_Enable_Fast_Update.exe). Выбери **Last Exit 93.exe** в своей папке игры. Установщик сохранит копию заменяемых файлов в `.launcher-backups`.
+3. В открывшемся лаунчере выбери **Full** или **Lite** и нажми **Fast Update** (`Ctrl+U`). После обновления проверь версию **0.9.5.9-rc7** и нажми **Играть**.
 
 В дальнейшем **Fast Update** сам проверяет лаунчер и выбранную сборку. При обновлении лаунчер перезапустится и продолжит проверку игры. Если используешь обе редакции, повтори проверку для второй. Технический ZIP с именем `FastUpdate` вручную распаковывать не нужно.
 
-[Контрольные суммы файлов лаунчера](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Launcher_1_SHA256.txt)
+[Контрольные суммы файлов лаунчера](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.9-rc7/Launcher_2_SHA256.txt)
 
 ## Первая установка
 
-1. Скачай [лаунчер RC7 для Windows x64](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.8-rc7/Last_Exit_93_Launcher_1.zip). Распакуй **весь ZIP** в новую папку. Старую сборку и сохранения оставь на месте.
+1. Скачай [лаунчер RC7 для Windows x64](https://github.com/Laincetta/last-exit-93-releases/releases/download/v0.9.5.9-rc7/Last_Exit_93_Launcher_2.zip). Распакуй **весь ZIP** в новую папку. Старую сборку и сохранения оставь на месте.
 2. Запусти **Last Exit 93.exe**. Выбери **Full** с шейдерами или **Lite** без них и нажми **Установить**. Для первого запуска нужен интернет. Java 17 и моды скачиваются автоматически.
 3. Нажми **Играть**. Войди через Prism Launcher в учётную запись Microsoft с Minecraft Java Edition.
 4. Передай владельцу сервера свой ник Java для белого списка. В игре открой **Сетевая игра → Добавить сервер** и введи полученный у него адрес. Обе редакции рассчитаны на один сервер RC7.
@@ -26,13 +26,14 @@
 
 ### Что входит
 
-- Академия выживания, обновлённые подсказки, управление и инвентарь.
+- Академия с уточнённой схемой убежища, практикой с водой и помощью напарнику.
+- Новые профессии и черты, скрытность, медицина и перенос снаряжения. Мод Corpse сохраняет вещи в теле при отключённом keepInventory.
 - Визуальный профиль Field, оформление стыков поверхностей, освещение и звуки.
 - Визуальное старение мира за время активной игры и транспорт. Существующий город не требует пересоздания.
 
 ### Если не сработала автоматическая загрузка
 
-Положи **SHA256SUMS.txt** и **один** файл из этого выпуска рядом с EXE и повтори установку. Для Full нужен `Last_Exit_93_0.9.5.8-rc7.mrpack`, для Lite — `Last_Exit_93_0.9.5.8-rc7_Lite.mrpack`. Используй лаунчер RC7, он проверяет контрольные суммы и применяет локальные исправления совместимости к Ultimate Car Mod и Epic Fight. Импорт через сторонний лаунчер пропустит этот шаг.
+Положи **SHA256SUMS.txt** и **один** файл из этого выпуска рядом с EXE и повтори установку. Для Full нужен `Last_Exit_93_0.9.5.9-rc7.mrpack`, для Lite — `Last_Exit_93_0.9.5.9-rc7_Lite.mrpack`. Используй лаунчер RC7, он проверяет контрольные суммы и применяет локальные исправления совместимости к Ultimate Car Mod и Epic Fight. Импорт через сторонний лаунчер пропустит этот шаг.
 
 ### Частые вопросы
 
